@@ -1,6 +1,6 @@
 # Fatih Çelikel Kuruyemiş, site tasarımı önerileri
 
-Üç tasarımın çalışan örnekleri. Fiyatlar, stoklar ve telefon numarası örnektir.
+Beş tasarımın çalışan örnekleri. Fiyatlar, stoklar ve telefon numarası örnektir.
 
 Fotoğraflar: Unsplash (Unsplash License)
 
